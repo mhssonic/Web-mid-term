@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هوای شهر من</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="brand">هوای شهر من</h1>
+      <p class="tagline">وضعیت هوا و پیش‌بینی هفت‌روزه هر شهر</p>
+    </header>
+
+    <section class="search-section" aria-label="جستجوی شهر">
+      <form id="search-form" class="search-form" novalidate>
+        <label class="sr-only" for="city-input">نام شهر</label>
+        <input
+          id="city-input"
+          class="search-input"
+          type="text"
+          name="city"
+          placeholder="نام شهر را وارد کنید…"
+          autocomplete="off"
+        >
+        <button id="search-btn" class="search-btn" type="submit">جستجو</button>
+      </form>
+
+      <div id="recent-cities" class="recent-cities" hidden></div>
+
+      <div class="unit-toggle" role="group" aria-label="واحد دما">
+        <button type="button" id="unit-c" class="unit-btn is-active" data-unit="c">°C</button>
+        <button type="button" id="unit-f" class="unit-btn" data-unit="f">°F</button>
+      </div>
+    </section>
+
+    <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+
+    <section id="city-results" class="city-results" aria-label="نتایج جستجو" hidden></section>
+
+    <section id="current-weather" class="current-weather" aria-label="هوای فعلی" hidden></section>
+
+    <section id="forecast" class="forecast" aria-label="پیش‌بینی هفت روز" hidden></section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
